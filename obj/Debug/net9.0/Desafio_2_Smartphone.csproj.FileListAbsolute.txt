@@ -1,0 +1,14 @@
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\obj\Debug\net9.0\Desafio_2_Smartphone.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\obj\Debug\net9.0\Desafio_2_Smartphone.AssemblyInfoInputs.cache
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\obj\Debug\net9.0\Desafio_2_Smartphone.AssemblyInfo.cs
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\obj\Debug\net9.0\Desafio_2_Smartphone.csproj.CoreCompileInputs.cache
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\bin\Debug\net9.0\Desafio_2_Smartphone.exe
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\bin\Debug\net9.0\Desafio_2_Smartphone.deps.json
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\bin\Debug\net9.0\Desafio_2_Smartphone.runtimeconfig.json
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\bin\Debug\net9.0\Desafio_2_Smartphone.dll
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\bin\Debug\net9.0\Desafio_2_Smartphone.pdb
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\obj\Debug\net9.0\Desafio_2_Smartphone.dll
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\obj\Debug\net9.0\refint\Desafio_2_Smartphone.dll
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\obj\Debug\net9.0\Desafio_2_Smartphone.pdb
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\obj\Debug\net9.0\Desafio_2_Smartphone.genruntimeconfig.cache
+C:\Users\thdej\OneDrive\Área de Trabalho\Modulos_C#\Desafio_2_Smartphone\obj\Debug\net9.0\ref\Desafio_2_Smartphone.dll
